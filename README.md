@@ -13,7 +13,7 @@ Change the hardware IDs Windows reports, then put them all back with one command
 ## Quick start
 
 ```powershell
-git clone https://github.com/ard37880/Spoofer.git
+git clone https://github.com/steckh/Spoofer.git
 cd Spoofer
 .\Spoofer.cmd
 ```
